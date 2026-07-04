@@ -1,0 +1,12 @@
+aws_region                    = "us-east-1"
+vpc_name                      = "cursor-vpc"
+vpc_cidr                      = "10.0.0.0/16"
+availability_zones            = ["us-east-1a", "us-east-1b"]
+public_subnet_cidrs           = ["10.0.1.0/24", "10.0.2.0/24"]
+private_subnet_cidrs          = ["10.0.10.0/24", "10.0.11.0/24"]
+ec2_instance_type             = "t3.small"
+asg_min_size                  = 2
+asg_max_size                  = 6
+asg_cpu_target                = 70
+alb_health_check_path         = "/"
+asg_health_check_grace_period = 300
